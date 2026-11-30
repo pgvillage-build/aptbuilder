@@ -6,7 +6,7 @@ repositories:
   chainsmith:
     organization: pgvillage-tools
     # renovate: datasource=github-releases depName=pgvillage-tools/chainsmith
-    target_release: tags/v0.3.23
+    target_release: tags/v0.3.24
     asset_filter: '{{ repository }}_{{ version }}_linux_{{ binary_arch }}.tar.gz$'
     files:
       - src: '{{ repository }}'
