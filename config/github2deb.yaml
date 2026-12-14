@@ -15,7 +15,7 @@ repositories:
   pgtester:
     organization: pgvillage-tools
     # renovate: datasource=github-releases depName=pgvillage-tools/pgtester
-    target_release: tags/v0.6.14
+    target_release: tags/v0.6.16
     asset_filter: '{{ repository }}_{{ version }}_linux_{{ binary_arch }}.tar.gz$'
     files:
       - src: '{{ repository }}'
